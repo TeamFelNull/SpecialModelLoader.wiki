@@ -59,7 +59,7 @@ SpecialModelDataGenHelper.generateObjModel(item,modelLocation,flipV,ambientOcclu
 Available by calling from generateItemModels in FabricModelProvider.
 
 ```java
- @Override
+@Override
 public void generateItemModels(ItemModelGenerators itemModelGenerator) {
    SpecialModelDataGenHelper.generateObjModel(SMLTestItems.OBJ_MODEL_ITEM, new ResourceLocation(SMLTest.MODID, "models/item/sea_cheken_pack/sea_chicken.obj"), true, false, null, itemModelGenerator.output);
 }
