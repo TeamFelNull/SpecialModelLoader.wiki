@@ -11,8 +11,7 @@ repositories {
     }
 }
 ```
-
-Feel free to rewrite the version.
+The version specified in dependencies should be rewritten to the version to be used.
 ```gradle
 dependencies {
     modApi "dev.felnull:special-model-loader:1.0.0-pre.1"
@@ -21,3 +20,7 @@ dependencies {
     include "dev.felnull:special-model-loader:1.0.0-pre.1"
 }
 ```
+## Startup Confirmation
+If the dependency was successfully added, special-model-loader should appear in the list of mods loaded when the client starts.  
+
+![Img](https://cdn.discordapp.com/attachments/358878159615164416/1056943860762284113/2022-12-26_23h37_13.png)
