@@ -1,7 +1,6 @@
 # Add SpecialModelLoader to your project
 To use this mod, you must first add it to your project's dependencies.
 
-## build.gradle
 FelNull Maven needs to be added to the repository
 ```gradle
 repositories {
