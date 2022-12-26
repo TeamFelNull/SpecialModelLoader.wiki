@@ -60,7 +60,7 @@ Available by calling from generateItemModels in FabricModelProvider.
 
 ```java
  @Override
-    public void generateItemModels(ItemModelGenerators itemModelGenerator) {
-        SpecialModelDataGenHelper.generateObjModel(SMLTestItems.OBJ_MODEL_ITEM, new ResourceLocation(SMLTest.MODID, "models/item/sea_cheken_pack/sea_chicken.obj"), true, false, null, itemModelGenerator.output);
-    }
+public void generateItemModels(ItemModelGenerators itemModelGenerator) {
+   SpecialModelDataGenHelper.generateObjModel(SMLTestItems.OBJ_MODEL_ITEM, new ResourceLocation(SMLTest.MODID, "models/item/sea_cheken_pack/sea_chicken.obj"), true, false, null, itemModelGenerator.output);
+}
 ```
