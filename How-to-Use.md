@@ -6,7 +6,7 @@ Example:
 ```json
 {
   "parent": "special-model-loader:builtin/obj",
-  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj"
+  "model": "modid:models/item/sea_cheken_pack/sea_chicken.obj"
 }
 ```
 In the case of OBJ, the mtl file is read from the same hierarchy as the .obj file.
@@ -19,7 +19,7 @@ Example:
 ```json
 {
   "parent": "special-model-loader:builtin/obj",
-  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj",
+  "model": "modid:models/item/sea_cheken_pack/sea_chicken.obj",
   "flip_v": true
 }
 ```
@@ -29,7 +29,7 @@ Example:
 ```json
 {
   "parent": "special-model-loader:builtin/obj",
-  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj",
+  "model": "modid:models/item/sea_cheken_pack/sea_chicken.obj",
   "particle": "minecraft:block/sand"
 }
 ```
@@ -39,7 +39,7 @@ Example:
 ```json
 {
   "parent": "special-model-loader:builtin/obj",
-  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj",
+  "model": "modid:models/item/sea_cheken_pack/sea_chicken.obj",
   "gui_light": "side",
   "ambientocclusion": true
 }
@@ -52,6 +52,6 @@ Example the Json below works fine:
 ```json
 {
   "loader": "forge:obj",
-  "model": "special-model-loader-test:models/item/parabolic_antenna/parabolic_antenna.obj"
+  "model": "modid:models/item/parabolic_antenna/parabolic_antenna.obj"
 }
 ```
