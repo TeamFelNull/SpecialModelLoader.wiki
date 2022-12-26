@@ -19,7 +19,7 @@ Example:
 ```json
 {
   "parent": "special-model-loader:builtin/obj",
-  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj"
+  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj",
   "flip_v": true
 }
 ```
@@ -29,12 +29,21 @@ Example:
 ```json
 {
   "parent": "special-model-loader:builtin/obj",
-  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj"
+  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj",
   "particle": "minecraft:block/sand"
 }
 ```
 ”display", "gui_light", and "ambientocclusion" can be changed as in the vanilla Json model.
 
+Example:
+```json
+{
+  "parent": "special-model-loader:builtin/obj",
+  "model": "special-model-loader-test:models/item/sea_cheken_pack/sea_chicken.obj",
+  "gui_light": "side",
+  "ambientocclusion": true
+}
+```
 ## Forge Compatible
 If a description exists for loading Forge's OBJ loader, it will be loaded as the model specified as "special-model-loader:builtin/obj".  
 This feature is useful when using a common Json between Forge and Fabric, such as a project using ArchitecturyApi.
