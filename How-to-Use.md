@@ -56,7 +56,7 @@ This mod provides a helper for automatic generation of Json models by data gener
 ```java
 SpecialModelDataGenHelper.generateObjModel(item,modelLocation,flipV,ambientOcclusion,particle,output);
 ```
-Available by calling from "FabricModelProvider#generateItemModels".
+Available by calling from "FabricModelProvider#generateObjModel".
 
 ```java
 @Override
