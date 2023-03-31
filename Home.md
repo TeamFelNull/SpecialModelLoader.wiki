@@ -20,8 +20,8 @@ Feel free to ask for additional support in the Discord server, just open a threa
 ![Discord](https://img.shields.io/discord/436404936151007241?label=discord&logo=discord&logoColor=ffffff&style=for-the-badge)
 
 ***
-![License](https://img.shields.io/github/license/TeamFelnull/SpecialModelLoader?color=9F9F9F&style=for-the-badge)
+<a href="https://github.com/TeamFelnull/SpecialModelLoader/blob/main/LICENSE">![License](https://img.shields.io/github/license/TeamFelnull/SpecialModelLoader?color=9F9F9F&style=for-the-badge)</a>
 <a href=https://github.com/TeamFelnull/SpecialModelLoader/graphs/contributors>![GitHub contributors](https://img.shields.io/github/contributors/TeamFelnull/SpecialModelLoader?color=9F9F9F&style=for-the-badge)</a>
-![GitHub commits since latest release (by date)](https://img.shields.io/github/commits-since/TeamFelnull/SpecialModelLoader/latest?color=9F9F9F&style=for-the-badge)
+<a href="https://github.com/TeamFelnull/SpecialModelLoader/commits/main">![GitHub commits since latest release (by date)](https://img.shields.io/github/commits-since/TeamFelnull/SpecialModelLoader/latest?color=9F9F9F&style=for-the-badge)</a>
 ![GitHub last commit](https://img.shields.io/github/last-commit/TeamFelnull/SpecialModelLoader?style=for-the-badge)
 <a href="https://github.com/TeamFelnull/SpecialModelLoader-Example/issues">![GitHub issues](https://img.shields.io/github/issues-raw/TeamFelnull/SpecialModelLoader?style=for-the-badge)</a>
