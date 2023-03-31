@@ -10,6 +10,7 @@
   * [Older versions.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Common-Problems#older-versions)
   * [Entities and animations.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Common-Problems#entities-and-animations)
   * [Unable to load model.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Common-Problems#unable-to-load-model-special-model-loaderbuiltinobj)
+  * [more ..](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Common-Problems)
 * [Data Generation](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Data-Generation)
 * [Forge Model Compatibility](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Forge-Model-Compatibility)
 * [Usage Example](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Usage_Example)
