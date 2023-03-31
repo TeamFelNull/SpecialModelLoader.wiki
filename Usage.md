@@ -6,6 +6,8 @@ Use your preferred 3D software to model and export your model to a OBJ format. Y
 * A MTL file (.mtl) - This defines the name of your materials, their properties, and their textures. This can be used by more than one model.
 * Texture files (.png, .jpeg, .bmp)
 
+![image](https://user-images.githubusercontent.com/96962269/229086538-2fb2176b-9232-448c-a12b-e13a48f3777c.png)
+
 By default, it's generally safe to save all of these files together as-is somewhere in your assets folder without further modification. _(src/main/resources/assets/<your_namespace>/models/<model_type> ..)_ However, if you'd like to separate your textures, materials, and models, you will most likely need to modify the resource locations within your files.
 
 ## Optional:
