@@ -13,10 +13,10 @@ repositories {
 
 ```gradle
 dependencies {
-    modApi "dev.felnull:special-model-loader:1.0.0"
+    modApi "dev.felnull:special-model-loader:1.1.0"
     
     //Required if you want this mod to be embedded by jar-in-jar
-    include "dev.felnull:special-model-loader:1.0.0"
+    include "dev.felnull:special-model-loader:1.1.0"
 }
 ```
 > The version specified in dependencies should be rewritten to match the version to be used.
