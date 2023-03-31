@@ -13,7 +13,7 @@ By default, it's generally safe to save all of these files together as-is somewh
 ## Optional:
 <details close><summary><b>Specifying the resource location.</b></summary>
 
-In your MTL file, `map_kd` specifies the [location](https://minecraft.fandom.com/wiki/Resource_location) of your texture.
+In your MTL file, change the value of `map_kd` to your [resource location](https://minecraft.fandom.com/wiki/Resource_location).
 > Export options like Blender's [path mode](https://docs.blender.org/manual/en/2.80/addons/io_scene_obj.html#properties) (absolute, relative ..) may change the generated resource location.
 
 `example_materials.mtl`
