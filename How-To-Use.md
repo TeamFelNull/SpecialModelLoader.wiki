@@ -1,5 +1,5 @@
-# Creating and preparing a 3D model.
-If you already have a 3D model, 
+# 1. Create and prepare a 3D model.
+If you already have a 3D model, [Create your JSON model.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/How-To-Use#create-your-json-model)
 
 Use your preferred 3D software to model and export your model to a OBJ format. Your prepared model should consist of: 
 * An OBJ file (.obj) - This defines the 3D geometry of your model and specifies which textures to use for each "part" and how they are applied.
@@ -13,7 +13,7 @@ When starting your project in Blockbench, select the **Generic Model** template 
 
 For existing projects, go to **File/Convert Project** and select **Generic Model**.
 
-# Loading and assigning your model.
+# Create your JSON model.
 ## 1. Add your model to your project assets.
 
 ## 2.
