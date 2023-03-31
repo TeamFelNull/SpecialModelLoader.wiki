@@ -1,4 +1,6 @@
 # Creating and preparing a 3D model.
+If you already have a 3D model, 
+
 Use your preferred 3D software to model and export your model to a OBJ format. Your prepared model should consist of: 
 * An OBJ file (.obj) - This defines the 3D geometry of your model and specifies which textures to use for each "part" and how they are applied.
 * A MTL file (.mtl) - This defines the name of your materials, their properties, and their textures. This can be used by more than one model.
