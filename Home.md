@@ -13,7 +13,6 @@ Please refer to [SpecialModelLoader-Example](https://github.com/TeamFelnull/Spec
 
 ***
 ![License](https://img.shields.io/github/license/TeamFelnull/SpecialModelLoader?color=9F9F9F&style=for-the-badge)
-![Maintenance](https://img.shields.io/maintenance/yes/2023?style=for-the-badge)
 ![GitHub contributors](https://img.shields.io/github/contributors/TeamFelnull/SpecialModelLoader?color=9F9F9F&style=for-the-badge)
 ![GitHub commits since latest release (by date)](https://img.shields.io/github/commits-since/TeamFelnull/SpecialModelLoader/latest?color=9F9F9F&style=for-the-badge)
 ![GitHub last commit](https://img.shields.io/github/last-commit/TeamFelnull/SpecialModelLoader?style=for-the-badge)
