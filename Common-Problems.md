@@ -19,3 +19,5 @@ public class ExampleModClient implements ClientModInitializer {
     }
 }
 ```
+
+## Caused by: java.lang.IllegalStateException: trying to load net.fabricmc.loader.impl.FabricLoaderImpl from target class loader
