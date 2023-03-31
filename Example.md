@@ -1,1 +1,1 @@
-https://github.com/TeamFelnull/SpecialModelLoader-Example
+Please refer to [SpecialModelLoader-Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) for usage examples.
