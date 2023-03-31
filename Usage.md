@@ -206,4 +206,15 @@ Minecraft's default display settings: https://mcreator.net/wiki/blockbench-block
 
 Your model should be available to use in your project.
 
-For additional help, see Fabric's official documentation to creating a block: https://fabricmc.net/wiki/tutorial:blocks.
+`ExampleMod.class` from [fabricmc.net](https://fabricmc.net/wiki/tutorial:blocks).
+```java
+public class ExampleMod implements ModInitializer {
+     
+    public static final Block EXAMPLE_BLOCK = new Block(FabricBlockSettings.of(Material.METAL).strength(4.0f));
+     
+    @Override
+    public void onInitialize() {
+        Registry.register(Registries.BLOCK, new Identifier("tutorial", "example_block"), EXAMPLE_BLOCK);
+    }
+}
+```
