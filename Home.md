@@ -2,7 +2,10 @@
 <div align="center">
 <img src="https://img.shields.io/modrinth/dt/ajFw7VkX?color=17b85a&label=%20&logo=modrinth&logoColor=ffffff&style=for-the-badge" alt="Modrinth">
 <img src="https://cf.way2muchnoise.eu/full_782421_%20(E04E14-E04E14-ffffff-ffffff-ffffff).svg?badge_style=for_the_badge" alt="Curseforge">
+
+[Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) · [Report an Issue](https://github.com/TeamFelnull/SpecialModelLoader/issues/new/choose) · [Getting Started](https://github.com/TeamFelnull/SpecialModelLoader/issues/new/choose)
 </div>
+
 
 Special Model Loader is a library for loading OBJ models in Fabric.
 
