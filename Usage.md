@@ -207,31 +207,3 @@ Minecraft's default display settings: https://mcreator.net/wiki/blockbench-block
 Your model should be available to use in your project.
 
 For additional help, see Fabric's official documentation to creating a block: https://fabricmc.net/wiki/tutorial:blocks.
-
-# Forge Compatibility
-
-Models that use [Forge's native OBJ loader](https://docs.minecraftforge.net/en/1.19.x/rendering/modelloaders/) can also be loaded using SML. No changes are necessary. This is useful when using a shared JSON between Forge and Fabric, such as Architectury API projects.
-
-```json
-{
-  "loader": "forge:obj",
-  "model": "examplemod:models/item/example_model.obj"
-}
-```
-
-# Data Generation
-
-This mod provides a helper for automatic generation of model JSONs with data generators.
-
-```
-SpecialModelDataGenHelper.generateObjModel(item, modelLocation, flipV, ambientOcclusion, particle, output);
-```
-
-Available by calling from "FabricModelProvider#generateItemModels".
-
-```java
-@Override
-public void generateItemModels(ItemModelGenerators itemModelGenerator) {
-   SpecialModelDataGenHelper.generateObjModel(SMLTestItems.OBJ_MODEL_ITEM, new ResourceLocation(SMLTest.MODID, "models/item/example_model.obj"), true, false, null, itemModelGenerator.output);
-}
-```
