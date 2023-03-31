@@ -21,3 +21,4 @@ public class ExampleModClient implements ClientModInitializer {
 ```
 
 ## Caused by: java.lang.IllegalStateException: trying to load net.fabricmc.loader.impl.FabricLoaderImpl from target class loader
+Use the latest version of SML or downgrade Fabric Loom from 1.1 to 1.0.
