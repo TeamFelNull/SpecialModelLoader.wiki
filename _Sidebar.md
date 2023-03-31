@@ -1,1 +1,6 @@
-Home
+[Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
+[Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
+[Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
+[Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
+[Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
+[Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
