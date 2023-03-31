@@ -1,4 +1,4 @@
-<h1 align="center">Special Model Loader</h1>
+<h1 align="center">SML Wiki</h1>
 <div align="center">
 Special Model Loader is a library for loading OBJ models in Fabric.
 
@@ -15,8 +15,9 @@ Currently this mod only supports (Wavefront) OBJ models in Fabric only.
 
 Please refer to [SpecialModelLoader-Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) for usage examples.
 
-# Additional Support
+## Additional Support
 To ask for additional support, join the Discord server and open a thread in the #special-model-loader channel.
+
 ![Discord](https://img.shields.io/discord/436404936151007241?label=discord&logo=discord&logoColor=ffffff&style=for-the-badge)
 
 ***
