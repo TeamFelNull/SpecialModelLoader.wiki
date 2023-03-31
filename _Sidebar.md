@@ -1,5 +1,7 @@
 * [Home](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
 * [Getting Started](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
+  * [1. Add SpecialModelLoader to your build.gradle file.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Getting-Started#1-add-specialmodelloader-to-your-buildgradle-file)
+  * [2. Specify the scope of model loading.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Getting-Started#2-specify-the-scope-of-model-loading)
 * [How To Use](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
 * [OBJ Model](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
 * [Troubleshooting](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki)
