@@ -1,5 +1,6 @@
-<h1 align="center">SML Wiki</h1>
 <div align="center">
+<img height=100  src="https://user-images.githubusercontent.com/96962269/229103994-d42aca96-c165-4265-b1d3-66c41c1ee55c.png">
+<h1>SML Wiki</h1>
 Special Model Loader is a library for loading OBJ models in Fabric.
 
 [Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) · [Report an Issue](https://github.com/TeamFelnull/SpecialModelLoader/issues/new/choose) · [Getting Started](https://github.com/TeamFelnull/SpecialModelLoader/wiki/Getting-Started)
