@@ -12,3 +12,4 @@
   * [Unable to load model.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Common-Problems#unable-to-load-model-special-model-loaderbuiltinobj)
 * [Data Generation](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Data-Generation)
 * [Forge Model Compatibility](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Forge-Model-Compatibility)
+* [Usage Example](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Usage_Example)
