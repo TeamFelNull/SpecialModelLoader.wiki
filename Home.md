@@ -15,7 +15,7 @@ Development inspired by [FOML](https://github.com/OnyxStudios/FOML) and [Myron](
 
 Please see [SpecialModelLoader-Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) for usage examples.
 
-## Additional Support
+## Additional support.
 Feel free to ask for additional support in the Discord server, just open a thread in the `#special-model-loader` channel.
 
 ![Discord](https://img.shields.io/discord/436404936151007241?label=discord&logo=discord&logoColor=ffffff&style=for-the-badge)
