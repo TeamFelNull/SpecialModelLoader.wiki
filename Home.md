@@ -11,7 +11,7 @@ Special Model Loader is a library for loading OBJ models in Fabric.
 
 ***
 
-Development inspired by [FOML](https://github.com/OnyxStudios/FOML) and [Myron](https://github.com/Haven-King/myron), but neither libraries are available for use in the 1.19 version of Fabric.
+Development inspired by [FOML](https://github.com/OnyxStudios/FOML) and [Myron](https://github.com/Haven-King/myron).
 
 Please see [SpecialModelLoader-Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) for usage examples.
 
