@@ -6,8 +6,8 @@ Special Model Loader is a library for loading OBJ models in Fabric.
 
 <a href="https://modrinth.com/mod/special-model-loader"><img src="https://img.shields.io/modrinth/dt/ajFw7VkX?color=17b85a&label=%20&logo=modrinth&logoColor=ffffff&style=for-the-badge" alt="Modrinth"></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/special-model-loader/"><img src="https://cf.way2muchnoise.eu/full_782421_%20(E04E14-E04E14-ffffff-ffffff-ffffff).svg?badge_style=for_the_badge" alt="Curseforge"></a>
-</div>
 <a href="https://github.com/TeamFelnull/SpecialModelLoader/releases/latest"><img src="https://img.shields.io/github/v/release/TeamFelnull/SpecialModelLoader?color=%2344CC11&style=for-the-badge"></a>
+</div>
 
 ***
 
