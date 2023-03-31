@@ -10,13 +10,12 @@ Special Model Loader is a library for loading OBJ models in Fabric.
 
 ***
 
-Developed inspired by [FOML](https://github.com/OnyxStudios/FOML) and [Myron](https://github.com/Haven-King/myron).
-Currently this mod only supports (Wavefront) OBJ models in Fabric only.
+Development inspired by [FOML](https://github.com/OnyxStudios/FOML) and [Myron](https://github.com/Haven-King/myron), but neither libraries are available for use in the 1.19 version of Fabric.
 
 Please refer to [SpecialModelLoader-Example](https://github.com/TeamFelnull/SpecialModelLoader-Example) for usage examples.
 
 ## Additional Support
-To ask for additional support, join the Discord server and open a thread in the #special-model-loader channel.
+Feel free to ask for additional support in the Discord server, just open a thread in the `#special-model-loader` channel.
 
 ![Discord](https://img.shields.io/discord/436404936151007241?label=discord&logo=discord&logoColor=ffffff&style=for-the-badge)
 
