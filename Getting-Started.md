@@ -4,7 +4,7 @@ Add the following statement to build.gradle
 
 FelNull Maven needs to be added to the repository
 
-```
+```gradle
 repositories {
     maven {
         name = "FelNull Maven"
@@ -15,7 +15,7 @@ repositories {
 
 The version specified in dependencies should be rewritten to the version to be used.
 
-```
+```gradle
 dependencies {
     modApi "dev.felnull:special-model-loader:1.0.0"
     
@@ -36,7 +36,7 @@ This event checks if a special model loading should be applied to the target mod
 
 Example of applying only to a specific namespace:
 
-```
+```java
 public class ExampleModClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
