@@ -46,4 +46,4 @@ public class ExampleModClient implements ClientModInitializer {
 }
 ```
 
-# Next: [How To Use](https://github.com/TeamFelnull/SpecialModelLoader/wiki/How-to-Use)
+# Next: [How To Use](https://github.com/starboyceleste/SpecialModelLoader/wiki/How-to-Use)
