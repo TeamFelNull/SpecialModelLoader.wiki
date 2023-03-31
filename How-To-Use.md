@@ -1,6 +1,22 @@
-# Specify the model to read with Json
+# Creating and preparing a 3D model.
+Use your preferred 3D software to model and export your model to a OBJ format. Your prepared model should consist of: 
+* An OBJ file (.obj) - This defines the 3D geometry of your model and specifies which textures to use for each "part" and how they are applied.
+* A MTL file (.mtl) - This defines the name of your materials, their properties, and their textures. This can be used by more than one model.
+* Texture files (.png, .jpeg, .bmp)
 
-When loading a special model with this mod, specify it in much the same way as a vanilla model.
+By default, it's generally safe to save all of these files together as-is somewhere in your assets folder without further modification. _(assets/yourname/models/block ..)_ However, if you'd like to separate your textures, materials, and models, you will most likely need to modify the resource locations within your files.
+## Common problems:
+### Blockbench: Exporting to .OBJ isn't available.
+When starting your project in Blockbench, select the **Generic Model** template or go to **File/New/Generic Model**.
+
+For existing projects, go to **File/Convert Project** and select **Generic Model**.
+
+# Loading and assigning your model.
+## 1. Add your model to your project assets.
+
+## 2.
+
+When adding a special model, construct it in much the same way as a vanilla JSON model.
 In "parent" write the model type (currently only obj is supported) and in "model" write the path to the model file to be loaded.
 
 ```json
@@ -9,6 +25,8 @@ In "parent" write the model type (currently only obj is supported) and in "model
   "model": "modid:models/item/sea_cheken_pack/sea_chicken.obj"
 }
 ```
+
+## 3. Specify the model to read with JSON. 
 
 In the case of OBJ, the mtl file is read from the same hierarchy as the .obj file.
 
