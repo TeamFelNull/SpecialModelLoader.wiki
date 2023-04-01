@@ -9,7 +9,7 @@ Only item and block models are supported; rendering and animation of entities su
 ## Unable to load model: 'special-model-loader:builtin/obj'
 
 If the model loading scope is not defined, it will not be loaded.
-Please refer to: "[Specify the scope of model loading.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/Getting-Started#2-specify-the-scope-of-model-loading)"
+Please refer to: "[Specify the scope of model loading.](https://github.com/TeamFelnull/SpecialModelLoader/wiki/Getting-Started#2-specify-the-scope-of-model-loading)"
 
 ```java
 public class ExampleModClient implements ClientModInitializer {

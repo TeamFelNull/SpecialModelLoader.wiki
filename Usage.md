@@ -1,5 +1,5 @@
 # 1. Create and prepare a 3D model.
-If you already have a 3D model ready, **skip to:** [Create your model JSON.](https://github.com/starboyceleste/SpecialModelLoader-wiki/wiki/How-To-Use#create-your-json-model)
+If you already have a 3D model ready, **skip to:** [Create your model JSON.](https://github.com/TeamFelnull/SpecialModelLoader/wiki/How-To-Use#create-your-json-model)
 
 Use your preferred 3D software to model and export your model to a OBJ format. Your prepared model should consist of: 
 * An OBJ file (.obj) - This defines the 3D geometry of your model and specifies which textures to use for each "part" and how they are applied.
