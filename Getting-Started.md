@@ -1,7 +1,7 @@
-# Add SpecialModelLoader to your project
-Add the following statement to build.gradle
+# 1. Add SpecialModelLoader to your `build.gradle` file.
 
-FelNull Maven needs to be added to the repository
+In your your mod's `build.gradle` file, declare the following statements to your **repositories{}** and **dependencies{}**.
+
 ```gradle
 repositories {
     maven {
@@ -11,27 +11,32 @@ repositories {
 }
 ```
 
-The version specified in dependencies should be rewritten to the version to be used.
 ```gradle
 dependencies {
-    modApi "dev.felnull:special-model-loader:1.0.0"
+    modApi "dev.felnull:special-model-loader:1.1.0"
     
     //Required if you want this mod to be embedded by jar-in-jar
-    include "dev.felnull:special-model-loader:1.0.0"
+    include "dev.felnull:special-model-loader:1.1.0"
 }
 ```
+> The version specified in dependencies should be rewritten to match the version to be used.
 
-# Specify the scope of Model loading
-Scopes for loading should be specified without applying special loading to all models to prevent unnecessary loading or conflicts with other mods.  
+Gradle should download the required JavaDocs for your project. If not, you can find them [here](https://maven.felnull.dev/dev/felnull/special-model-loader/).
+
+# 2. Specify the scope of model loading.
+
+Scopes for loading should be specified to prevent unnecessary loading or conflicts with other mods.
 
 Register a dedicated event during client initialization.
+
 ```java
- SpecialModelLoaderEvents.LOAD_SCOPE.register(event);
+SpecialModelLoaderEvents.LOAD_SCOPE.register(event);
 ```
 
-This event checks if a special model loading should be applied to the target model location.  
+This event checks if a special model loading should be applied to the target model location.
 
 Example of applying only to a specific namespace:
+
 ```java
 public class ExampleModClient implements ClientModInitializer {
     @Override
@@ -40,3 +45,5 @@ public class ExampleModClient implements ClientModInitializer {
     }
 }
 ```
+
+# Next: [How To Use](https://github.com/starboyceleste/SpecialModelLoader/wiki/How-to-Use)
