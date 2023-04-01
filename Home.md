@@ -18,7 +18,7 @@ Please see [SpecialModelLoader-Example](https://github.com/TeamFelnull/SpecialMo
 ## Additional support.
 Feel free to ask for additional support in the Discord server, just open a thread in the `#special-model-loader` channel.
 
-![Discord](https://img.shields.io/discord/436404936151007241?label=discord&logo=discord&logoColor=ffffff&style=for-the-badge)
+<a href="https://discord.gg/X9BUF9A"><img src="https://img.shields.io/discord/436404936151007241?label=discord&logo=discord&logoColor=ffffff&style=for-the-badge"></a>
 
 ***
 <a href="https://github.com/TeamFelnull/SpecialModelLoader/blob/main/LICENSE">![License](https://img.shields.io/github/license/TeamFelnull/SpecialModelLoader?color=9F9F9F&style=for-the-badge)</a>
