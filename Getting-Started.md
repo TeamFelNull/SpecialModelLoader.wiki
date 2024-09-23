@@ -13,10 +13,10 @@ repositories {
 
 ```gradle
 dependencies {
-    modApi "dev.felnull:special-model-loader:1.1.0"
+    modApi "dev.felnull:special-model-loader:1.3.0"
     
     //Required if you want this mod to be embedded by jar-in-jar
-    include "dev.felnull:special-model-loader:1.1.0"
+    include "dev.felnull:special-model-loader:1.3.0"
 }
 ```
 > The version specified in dependencies should be rewritten to match the version to be used.
@@ -37,11 +37,25 @@ This event checks if a special model loading should be applied to the target mod
 
 Example of applying only to a specific namespace:
 
+## For versions before 1.3.0
+
 ```java
 public class ExampleModClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         SpecialModelLoaderEvents.LOAD_SCOPE.register(location -> ExampleMod.MODID.equals(location.getNamespace()));
+    }
+}
+```
+## For versions after 1.3.0
+
+```java
+public class ExampleModClient implements ClientModInitializer {
+    @Override
+    public void onInitializeClient() {
+         SpecialModelLoaderEvents.LOAD_SCOPE.register(() -> {
+            return (resourceManager, location) -> ExampleMod.MODID.equals(location.getNamespace());
+        });
     }
 }
 ```
