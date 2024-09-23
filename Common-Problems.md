@@ -15,7 +15,9 @@ Please refer to: "[Specify the scope of model loading.](https://github.com/TeamF
 public class ExampleModClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        SpecialModelLoaderEvents.LOAD_SCOPE.register(location -> ExampleMod.MODID.equals(location.getNamespace()));
+        SpecialModelLoaderEvents.LOAD_SCOPE.register(() -> {
+            return (resourceManager, location) -> ExampleMod.MODID.equals(location.getNamespace());
+        });
     }
 }
 ```
