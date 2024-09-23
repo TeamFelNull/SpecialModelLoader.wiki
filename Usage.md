@@ -206,6 +206,20 @@ Minecraft's default display settings: https://mcreator.net/wiki/blockbench-block
 }
 ```
 </details>
+<details close><summary>"mtl_override" - Overwrite the location of the mtl file.</summary>
+
+`"mtl_override"` can be used to specify the location of the mtl file.  
+The default is the location where the model name extension is changed from “obj” to “mtl” at the same level as the obj file.
+
+`example_model.json`
+```json
+{
+  "parent": "special-model-loader:builtin/obj",
+  "model": "examplemod:models/block/example_model.obj",
+  "mtl_override": "examplemod:models/block/mtl_dir/example_model.mtl"
+}
+```
+</details>
 
 # 3. Use your model.
 
